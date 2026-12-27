@@ -39,6 +39,8 @@ Detailed project planning and requirement specifications are available in the [`
 | 06 | [Features](./docs/06_FEATURES.md) | Source role, destination role, and additional features |
 | 07 | [Functional Requirements](./docs/07_FUNCTIONAL_REQUIREMENTS.md) | Core capabilities and system behaviors |
 | 08 | [Non-Functional Requirements](./docs/08_NON_FUNCTIONAL_REQUIREMENTS.md) | Usability, reliability, security, and quality standards |
+| 09 | [System Architecture](./docs/09_SYSTEM_ARCHITECTURE.md) | High-level system components and data flow |
+| 10 | [Application Workflow](./docs/10_APPLICATION_WORKFLOW.md) | End-to-end operational flows and sequence diagram |
 
 ---
 
