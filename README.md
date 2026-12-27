@@ -1,0 +1,48 @@
+# TabletTime
+
+**TabletTime** is a caregiver-assisted medication reminder and adherence tracking application designed specifically for elderly patients and their families. It bridges the gap between family caregivers who manage complex medication schedules and elderly loved ones who need simple, reliable, and accessible reminders.
+
+---
+
+## Purpose
+
+Medication non-adherence among elderly individuals is a widespread challenge caused by memory decline, complex multi-drug regimens, poor eyesight, and unfamiliarity with complicated mobile apps. Families and caregivers often worry about whether their loved ones have taken their medicines on time—especially when living apart.
+
+TabletTime solves this by separating **schedule management** (handled by a caregiver or family member) from **daily reminder interaction** (experienced by the elderly patient through a clean, high-contrast, one-tap interface).
+
+---
+
+## Key Features
+
+- **Dual-Role Architecture**
+  - **Source Role (Caregiver / Family Member):** Remotely create, edit, and manage medication schedules, dosages, and refill alerts, while tracking real-time adherence.
+  - **Destination Role (Elderly Patient):** Receive clear, loud, and easy-to-read reminders with simple one-tap confirmation (`Taken` / `Snooze`).
+- **Real-Time Adherence Notifications:** Instant alerts to caregivers when a dose is confirmed, snoozed, or missed.
+- **Visual Pill Identification:** Attach medicine photos and clear dosage instructions to prevent confusion between similar-looking tablets.
+- **Refill & Stock Tracking:** Automatic low-stock warnings so essential medications never run out unexpectedly.
+- **Accessible & Senior-Friendly UI:** Large typography, high-contrast colors, minimal navigation, and optional voice/audio prompts.
+- **Adherence History & Reports:** Daily, weekly, and monthly medication logs that can be reviewed by families or shared with healthcare providers.
+
+---
+
+## Project Documentation
+
+Detailed project planning and requirement specifications are available in the [`docs/`](./docs/) directory:
+
+| No. | Document | Description |
+| :--- | :--- | :--- |
+| 01 | [Project Overview](./docs/01_PROJECT_OVERVIEW.md) | What TabletTime is and how it works |
+| 02 | [Problem Statement](./docs/02_PROBLEM_STATEMENT.md) | Why elderly people forget medicines and challenges faced by families |
+| 03 | [Project Objectives](./docs/03_PROJECT_OBJECTIVES.md) | Main goals and expected outcomes |
+| 04 | [Existing System](./docs/04_EXISTING_SYSTEM.md) | Existing medicine reminder apps and their limitations |
+| 05 | [Proposed Solution](./docs/05_PROPOSED_SOLUTION.md) | How TabletTime solves the identified problems |
+| 06 | [Features](./docs/06_FEATURES.md) | Source role, destination role, and additional features |
+| 07 | [Functional Requirements](./docs/07_FUNCTIONAL_REQUIREMENTS.md) | Core capabilities and system behaviors |
+| 08 | [Non-Functional Requirements](./docs/08_NON_FUNCTIONAL_REQUIREMENTS.md) | Usability, reliability, security, and quality standards |
+
+---
+
+## Repository Status
+
+> **Current Phase:** Foundation & Documentation  
+> Implementation, system architecture diagrams, technology stack selection, and database design will follow once the documentation foundation is complete.
