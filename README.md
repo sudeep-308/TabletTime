@@ -41,6 +41,8 @@ Detailed project planning and requirement specifications are available in the [`
 | 08 | [Non-Functional Requirements](./docs/08_NON_FUNCTIONAL_REQUIREMENTS.md) | Usability, reliability, security, and quality standards |
 | 09 | [System Architecture](./docs/09_SYSTEM_ARCHITECTURE.md) | High-level system components and data flow |
 | 10 | [Application Workflow](./docs/10_APPLICATION_WORKFLOW.md) | End-to-end operational flows and sequence diagram |
+| 11 | [Technology Stack](./docs/11_TECHNOLOGY_STACK.md) | Recommended frameworks, storage, and services |
+| 12 | [Database Design](./docs/12_DATABASE_DESIGN.md) | Entity-relationship diagram and core table schemas |
 
 ---
 
