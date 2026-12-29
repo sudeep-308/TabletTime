@@ -43,6 +43,10 @@ Detailed project planning and requirement specifications are available in the [`
 | 10 | [Application Workflow](./docs/10_APPLICATION_WORKFLOW.md) | End-to-end operational flows and sequence diagram |
 | 11 | [Technology Stack](./docs/11_TECHNOLOGY_STACK.md) | Recommended frameworks, storage, and services |
 | 12 | [Database Design](./docs/12_DATABASE_DESIGN.md) | Entity-relationship diagram and core table schemas |
+| 13 | [API Design](./docs/13_API_DESIGN.md) | REST endpoints, auth, and offline sync contracts |
+| 14 | [UI/UX Wireframes](./docs/14_UI_UX_WIREFRAMES.md) | Source and Destination screen layouts and flows |
+| 15 | [Testing Plan](./docs/15_TESTING_PLAN.md) | Testing levels and critical verification scenarios |
+| 16 | [Deployment Guide](./docs/16_DEPLOYMENT_GUIDE.md) | Environments, configuration, CI/CD, and release checklist |
 
 ---
 
