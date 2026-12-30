@@ -39,3 +39,5 @@ The Destination role is designed for maximum simplicity, visibility, and zero co
 - **Medication Pause / Vacation Mode:** Temporarily pause specific prescriptions without deleting historical data.
 - **Duplicate-Dose Safety Guard:** Detects and warns the elderly patient (and notifies the caregiver) if a dose is accidentally tapped as **Taken** again shortly after already being confirmed, preventing double-dosing.
 - **Doctor Appointment & Prescription Renewal Reminders:** Lets caregivers track upcoming doctor check-ups and prescription expiry dates, with quick exportable adherence summaries for medical visits.
+- **Caregiver Handoff & Shift Notes:** Enables multiple family caregivers to share short observation notes (e.g., side effects or temporary doctor instructions) and assign an on-duty primary caregiver for escalation alerts.
+- **Low-Battery & Device Offline Alerts:** Alerts caregivers if the elderly patient's Destination device drops below a low-battery threshold (e.g., 15%) or stays offline beyond a configured interval, helping prevent silently missed alarms.

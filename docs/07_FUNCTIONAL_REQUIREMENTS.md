@@ -37,3 +37,7 @@ This document defines what **TabletTime** must do to support the Source (Caregiv
 ## 7. Safety Guards & Appointment Tracking
 - **FR-19:** The system shall warn the Destination user and prevent duplicate logging (and notify the Source user if overridden) when a dose that was already marked **Taken** is tapped again within the same scheduled window.
 - **FR-20:** The Source user shall be able to record doctor appointments and prescription renewal dates and receive timely advance reminders.
+
+## 8. Caregiver Coordination & Device Health
+- **FR-21:** Source users shall be able to post shared handoff/observation notes on a patient profile and designate an on-duty primary caregiver for escalation alerts.
+- **FR-22:** The system shall notify paired Source users when the Destination device reports a critically low battery level or remains offline beyond a caregiver-configured threshold.
