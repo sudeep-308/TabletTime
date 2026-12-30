@@ -33,3 +33,7 @@ This document defines what **TabletTime** must do to support the Source (Caregiv
 ## 6. History, Reporting & Emergency Contact
 - **FR-17:** The Source user shall be able to view historical adherence logs filtered by date range and medication.
 - **FR-18:** The Destination interface shall provide a one-tap **Emergency / Call Caregiver** action.
+
+## 7. Safety Guards & Appointment Tracking
+- **FR-19:** The system shall warn the Destination user and prevent duplicate logging (and notify the Source user if overridden) when a dose that was already marked **Taken** is tapped again within the same scheduled window.
+- **FR-20:** The Source user shall be able to record doctor appointments and prescription renewal dates and receive timely advance reminders.

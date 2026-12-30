@@ -37,3 +37,5 @@ The Destination role is designed for maximum simplicity, visibility, and zero co
 - **Multi-Language Support:** Interface and voice prompts adaptable to regional/preferred languages for elderly users.
 - **Customizable Grace Periods & Snooze Intervals:** Caregivers can tailor how long the system waits before escalating a missed dose.
 - **Medication Pause / Vacation Mode:** Temporarily pause specific prescriptions without deleting historical data.
+- **Duplicate-Dose Safety Guard:** Detects and warns the elderly patient (and notifies the caregiver) if a dose is accidentally tapped as **Taken** again shortly after already being confirmed, preventing double-dosing.
+- **Doctor Appointment & Prescription Renewal Reminders:** Lets caregivers track upcoming doctor check-ups and prescription expiry dates, with quick exportable adherence summaries for medical visits.
