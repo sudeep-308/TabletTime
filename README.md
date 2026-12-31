@@ -21,7 +21,25 @@ TabletTime solves this by separating **schedule management** (handled by a careg
 - **Visual Pill Identification:** Attach medicine photos and clear dosage instructions to prevent confusion between similar-looking tablets.
 - **Refill & Stock Tracking:** Automatic low-stock warnings so essential medications never run out unexpectedly.
 - **Accessible & Senior-Friendly UI:** Large typography, high-contrast colors, minimal navigation, and optional voice/audio prompts.
+- **Duplicate-Dose Safety Guard:** Warns the elderly patient (and alerts the caregiver if overridden) to prevent accidental double-dosing.
+- **Doctor Appointments & Prescription Renewals:** Tracks upcoming check-ups and prescription expiry dates with advance reminders.
+- **Caregiver Handoff Notes:** Allows multiple family caregivers to share observation notes and designate an on-duty primary contact.
+- **Low-Battery & Device Offline Alerts:** Notifies caregivers if the patient's device battery is critically low or stays offline too long.
 - **Adherence History & Reports:** Daily, weekly, and monthly medication logs that can be reviewed by families or shared with healthcare providers.
+
+---
+
+## Core Technical Files
+
+| File | Purpose |
+| :--- | :--- |
+| [architecture.md](./architecture.md) | Overall system architecture |
+| [system_design.md](./system_design.md) | Technical design & reliability/security choices |
+| [workflow.md](./workflow.md) | Sender-to-receiver workflow & sequence diagram |
+| [database_schema.md](./database_schema.md) | Relational database schema & ER diagram |
+| [api_documentation.md](./api_documentation.md) | Complete REST API endpoint reference |
+| [.gitignore](./.gitignore) | Git ignore rules for Node/Next.js, Python, Flutter, and secrets |
+| [LICENSE](./LICENSE) | MIT License |
 
 ---
 
@@ -52,5 +70,5 @@ Detailed project planning and requirement specifications are available in the [`
 
 ## Repository Status
 
-> **Current Phase:** Foundation & Documentation  
-> Implementation, system architecture diagrams, technology stack selection, and database design will follow once the documentation foundation is complete.
+> **Current Phase:** Documentation & Technical Design Complete  
+> Ready for application implementation (backend API, database setup, and frontend/mobile clients).
